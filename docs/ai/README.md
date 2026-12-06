@@ -1,6 +1,6 @@
 # Agent docs
 
-What an agent needs to change `ViciApp/.github` well, read off the code. The universal rules live in the [code standard](https://github.com/AntonioVentilii/officina/blob/main/standards/code.md); these pages only add what is specific to this repository.
+What an agent needs to change `ViciApp/.github` well, read off the code. The rules live in the [code standard](./code-standard.md); these pages only add what is specific to this repository.
 
 | Page                               | Read it when you                                                    |
 | ---------------------------------- | ------------------------------------------------------------------- |

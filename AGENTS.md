@@ -44,11 +44,11 @@ Nothing to run for a change that only touches Markdown.
 | Wire a new ViciApp repository to the shared checks | [`docs/ai/workflows/add-a-repository.md`](./docs/ai/workflows/add-a-repository.md)           |
 | Edit the org profile                               | [`docs/ai/workflows/edit-the-profile.md`](./docs/ai/workflows/edit-the-profile.md)           |
 
-**Truth hierarchy:** the code, then CI, then `CODEOWNERS`, then `docs/ai/**`, then this file, then tool layers such as `CLAUDE.md`; the [code standard](https://github.com/AntonioVentilii/officina/blob/main/standards/code.md#truth-hierarchy) says what to do on a contradiction. **Meta-update rule:** a change that adds a pattern, a shared piece, a convention or a workflow updates the matching page in the same pull request; [`docs/ai/governance.md`](./docs/ai/governance.md#meta-update-map) says which.
+**Truth hierarchy:** the code, then CI, then `CODEOWNERS`, then `docs/ai/**`, then this file, then tool layers such as `CLAUDE.md`; the [code standard](./docs/ai/code-standard.md#truth-hierarchy) says what to do on a contradiction. **Meta-update rule:** a change that adds a pattern, a shared piece, a convention or a workflow updates the matching page in the same pull request; [`docs/ai/governance.md`](./docs/ai/governance.md#meta-update-map) says which.
 
 ## Rules
 
-Every change follows the universal [code standard](https://github.com/AntonioVentilii/officina/blob/main/standards/code.md). What follows only adds what is specific to this repository.
+Every change follows the [code standard](./docs/ai/code-standard.md). What follows only adds what is specific to this repository.
 
 - **Every caller runs `main`.** Treat a merge to `main` as a deploy to every ViciApp repository. A change must keep passing the pull requests that are open across the org today, and it lands through the merge queue like everything else.
 - **The required status is a contract.** `pr-checks / pass` is the caller's job id (`pr-checks`) and this workflow's job id (`pass`). Renaming either breaks the `baseline` ruleset for every repository.
