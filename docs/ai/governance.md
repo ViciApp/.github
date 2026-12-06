@@ -21,7 +21,7 @@ An agent asks first before it: adds, removes or loosens a check in `pull-request
 
 ## Meta-update map
 
-A change that adds or changes one of these updates the matching page in the same pull request ([rule 13](https://github.com/AntonioVentilii/officina/blob/main/standards/code.md#13-docs-adapt-with-the-code)):
+A change that adds or changes one of these updates the matching page in the same pull request ([rule 13](./code-standard.md#13-docs-adapt-with-the-code)):
 
 | You changed                                                      | Update                                                                              |
 | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
